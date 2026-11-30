@@ -170,6 +170,7 @@ Vendored from [brotzky/performance-skills](https://github.com/brotzky/performanc
 | Skill | Command | What it does |
 |-------|---------|-------------|
 | [Adversarial Review](adversarial-review/) | `/adversarial-review` | Review a diff like a skeptic — assume it's broken, try to break it, and only report findings that survive an independent refutation pass. Scales from one inline pass to a multi-agent fan-out (one skeptic per domain → adversarial verify → synthesis). |
+| [Sharpen](sharpen/) | `/sharpen` | *User-invoked.* Make a task deeper, not bigger: what a top professional would add, the rawest source material, the exact methods, and an outside check that proves the result — then a rewritten prompt that asks for that. Vendored from [cursor/plugins `pstack`](https://github.com/cursor/plugins/tree/main/pstack) under MIT (see [`sharpen/LICENSE`](sharpen/LICENSE)). |
 
 ## Install
 
