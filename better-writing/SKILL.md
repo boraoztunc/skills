@@ -93,6 +93,30 @@ Search and filter empty states name the query and offer an exit: "No results for
 
 Placeholders show the expected format (`name@example.com`, `DD/MM/YYYY`). A placeholder is never the field's only label: it vanishes on input, and every field keeps a visible label.
 
+### 13. Say One Thing, Then Cut
+
+One message per element beats two or three. A shorter sentence is almost always better; when in doubt, delete. People skim, so the line they need must stand alone. Personality is seasoning: too much turns "conversational" into annoying, and a button says "Pay", never "Ka-chingggg".
+
+### 14. Copy Can't Fix the Design
+
+If copy says "Look for the arrow" or "Scroll right", the layout is the bug, not the words. A perfect error message is still an error: fix the cause (smarter inputs, defaults, constraints) before polishing the text. When rewrites stop helping, change the component, flow, or navigation. Some meaning needs a photo, map, or preview, not more words.
+
+### 15. Exact and True
+
+Say "Takes about 9 minutes", not "This may take a while"; one vague sentence can cause more support tickets than an outage. Copy never promises what the product doesn't do: no "free trial" that demands a card, no "private" for data that isn't. Money is shown in full up front: no surprise fees at checkout, renewal terms stated plainly. Bad news comes first and plain: what happened, what it means, what to do. Rewrite legal-required text so a regular person understands it, and make per-region variants instead of one clunky version that satisfies every law.
+
+### 16. Names and Formats Are Decisions
+
+Pick one format and hold it everywhere: `$45` vs `$45.00` vs `45 (USD)`, `July 5` vs `Next Tuesday`, `Settings` vs `Preferences`. Use the shared vocabulary users already know (Log in, Save, Edit, Delete) instead of invented words. Name features carefully: renaming one after launch is nearly impossible. Avoid "content" as a label: a movie, a note, a photo is called what it is. Check each key word's second meaning: "New" can read as unproven, "Safe" can make people worry.
+
+### 17. Don't Sell to People Who Already Chose
+
+Inside the product, help instead of persuading; extra marketing can talk users out of a choice they already made. Write for the user, not for the launch video. Users aren't stupid, they're busy, tired, or distracted: write for that moment. Where possible, let people act before demanding an account ("Continue as guest").
+
+### 18. Judge Copy in Place
+
+Never approve copy in a doc or spreadsheet. Read it in the real component, on the real device, at real data lengths, in every supported language (right-to-left layouts included). Turn on a screen reader and listen to it. Rewrite important strings many times, and reread them the next day.
+
 ## Common Mistakes
 
 | Mistake | Fix |
@@ -109,6 +133,17 @@ Placeholders show the expected format (`name@example.com`, `DD/MM/YYYY`). A plac
 | "No results." as the whole empty state | Orient and point forward with a next action |
 | Placeholder doing the label's job | Visible label; placeholder shows the format |
 | `"You have " + n + " messages"` | Full templated strings with pluralization |
+| Two or three messages in one toast or banner | Keep the one that matters; cut the rest |
+| "Look for the arrow" / "Scroll right" | Fix the layout; delete the instruction |
+| Rewording an error that keeps firing | Fix the input or default that causes it |
+| "This may take a while" | Give the real number: "Takes about 9 minutes" |
+| "Free trial" that asks for a card | Make the copy match what happens, or change the flow |
+| `$45` here, `$45.00` there | One format for money, dates, and times |
+| Invented label for a standard action | Shared vocabulary: Log in, Save, Edit, Delete |
+| Upsell copy inside a flow the user already paid for | Help them finish; sell elsewhere |
+| Copy approved in a doc | Review it in the component, on device, with a screen reader |
+
+Principles 13–18 draw on Nick DiLallo, "What I've learned writing for billions of users" (2026). The full rule set is in the `copywriting` skill: `copywriting/references/product-writing-lessons.md`.
 
 ## Reporting
 
