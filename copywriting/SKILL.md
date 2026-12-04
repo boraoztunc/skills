@@ -2,7 +2,7 @@
 name: copywriting
 description: When the user wants to write, rewrite, or improve marketing copy for any page — including homepage, landing pages, pricing pages, feature pages, about pages, or product pages. Also use when the user says "write copy for," "improve this copy," "rewrite this page," "marketing copy," "headline help," or "CTA copy." For email copy, see email-sequence. For popup copy, see popup-cro.
 metadata:
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # Copywriting
@@ -21,7 +21,7 @@ Gather this context (ask if not provided):
 - What is the ONE primary action you want visitors to take?
 
 ### 2. Audience
-- Who is the ideal customer?
+- Who is the ideal customer? Picture ONE specific person in a specific moment, not "everyone".
 - What problem are they trying to solve?
 - What objections or hesitations do they have?
 - What language do they use to describe their problem?
@@ -56,6 +56,18 @@ Use words your customers use. Mirror voice-of-customer from reviews, interviews,
 ### One Idea Per Section
 Each section should advance one argument. Build a logical flow down the page.
 
+### Say One Thing, Then Cut
+One message beats two or three. A shorter sentence is almost always better; when in doubt, delete. Long copy must earn its length.
+
+### Tell the Exact Truth
+"Takes nine minutes" beats "takes a few moments". One vague sentence can cause more support tickets than an outage. Never let copy promise what the product doesn't do ("free trial" that needs a card, "private" chats that aren't), and never hide costs or fees.
+
+### One Word Per Concept
+Pick one term for each thing and use it on every page, email and button. Users notice inconsistency before almost anything else. Prefer the shared vocabulary (Log in, Save, Edit) over invented words.
+
+### Don't Market to People Who Already Chose
+Inside the product and in onboarding, help instead of selling — extra persuasion can talk users out of a decision they already made.
+
 ---
 
 ## Writing Style Rules
@@ -76,6 +88,12 @@ Each section should advance one argument. Build a logical flow down the page.
 - Passive voice constructions?
 - Exclamation points? (remove them)
 - Marketing buzzwords without substance?
+- Any vague time, price or promise that should be exact?
+- Same thing called by two names?
+- Mixed formats for money, dates or times ("$45" vs "$45.00")?
+- Read in the real layout, on the real device — not only in a doc?
+
+Rewrite everything twice; rewrite headlines and key CTAs many more times. Reread tomorrow before shipping.
 
 For thorough line-by-line review, use the **copy-editing** skill after your draft.
 
@@ -99,7 +117,16 @@ Questions engage readers and make them think about their own situation.
 Analogies make abstract concepts concrete and memorable.
 
 ### Pepper in Humor (When Appropriate)
-Puns and wit make copy memorable—but only if it fits the brand and doesn't undermine clarity.
+Puns and wit make copy memorable—but only if it fits the brand and doesn't undermine clarity. On action buttons, never: "Pay" beats "Ka-chingggg". Too much personality turns conversational into annoying.
+
+### Check Second Meanings
+"New" can read as unproven; "safe" can make people worry. Ask what each key word also says.
+
+### Don't Write Around Design Problems
+If copy says "look for the arrow" or "scroll right", fix the layout instead. Some messages need a photo, map or demo, not more words.
+
+### Product & Interface Copy
+For the full rule set (naming, formats, errors, money, legal, localization, process) and a 10-point review checklist, see [references/product-writing-lessons.md](references/product-writing-lessons.md). For pure UI microcopy, also use **better-writing**.
 
 ---
 
@@ -209,6 +236,8 @@ Before writing, establish:
 - Playful or serious?
 - Bold or understated?
 - Technical or accessible?
+
+A voice must be specific — "human" or "friendly" says nothing. Keep one voice across pages, emails, notifications and help docs, whoever writes them.
 
 Maintain consistency, but adjust intensity:
 - Headlines can be bolder
