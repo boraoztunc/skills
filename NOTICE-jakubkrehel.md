@@ -44,3 +44,7 @@ for s in better-accessibility better-colors better-interface better-layout \
   rm -rf "$s" && cp -R "/tmp/jk/skills/$s" "$s" && rm -rf "$s/agents"
 done
 ```
+
+## Plugin layout changes
+
+This repository is now a Claude Code plugin. Skill folders live under `skills/` (copy upstream updates there, not to the repository root). Skills that need React are under `legacy-react/` and are not loaded. Some skills were rewritten for Svelte or gained a "Svelte and SvelteKit projects" note; re-apply those after any upstream sync.

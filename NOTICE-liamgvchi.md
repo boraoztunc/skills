@@ -64,3 +64,7 @@ tall ratios are `2:3`, `3:4`, `4:5`, and `9:16`. The script defaults to `9:16` (
 the nearest match to 3:5 (0.6); `4:5` (0.8) reads visibly too square for this poster style.
 Override with `ZINE_ASPECT`. The SKILL.md instructs the compiler not to restate pixel
 dimensions in the prompt, since the ratio is set through the API rather than the text.
+
+## Plugin layout changes
+
+This repository is now a Claude Code plugin. Skill folders live under `skills/` (copy upstream updates there, not to the repository root). Skills that need React are under `legacy-react/` and are not loaded. Some skills were rewritten for Svelte or gained a "Svelte and SvelteKit projects" note; re-apply those after any upstream sync.

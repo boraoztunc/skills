@@ -1,0 +1,15 @@
+{
+  "name": "product-studio",
+  "version": "1.0.0",
+  "description": "SvelteKit 3 + Svelte 5 + TypeScript product studio: framework implementation skills plus design, motion, copy, SEO and video skills.",
+  "author": { "name": "Benson Chege Mwaura", "url": "https://github.com/BensonMwaura" },
+  "repository": "https://github.com/BensonMwaura/product-studio",
+  "license": "MIT",
+  "keywords": ["svelte", "sveltekit", "typescript", "design", "motion", "ui"],
+  "agents": [
+    "./skills/impeccable/agents/impeccable-asset-producer.md",
+    "./skills/impeccable/agents/impeccable-documenter.md",
+    "./skills/impeccable/agents/impeccable-finish-reviewer.md",
+    "./skills/impeccable/agents/impeccable-manual-edit-applier.md"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "product-studio",
+  "description": "Marketplace for the product-studio plugin",
+  "owner": { "name": "Benson Chege Mwaura", "url": "https://github.com/BensonMwaura" },
+  "plugins": [
+    {
+      "name": "product-studio",
+      "source": "./",
+      "description": "SvelteKit 3 + Svelte 5 + TypeScript product studio"
+    }
+  ]
+}

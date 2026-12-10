@@ -74,3 +74,7 @@ Notable rejections:
   byte-identical 45KB file), only one loads any library at all, and no adopted
   `SKILL.md` references its demo. A demo shared between a skeuomorphism skill and a
   split-layout skill is evidence for neither.
+
+## Plugin layout changes
+
+This repository is now a Claude Code plugin. Skill folders live under `skills/` (copy upstream updates there, not to the repository root). Skills that need React are under `legacy-react/` and are not loaded. Some skills were rewritten for Svelte or gained a "Svelte and SvelteKit projects" note; re-apply those after any upstream sync.

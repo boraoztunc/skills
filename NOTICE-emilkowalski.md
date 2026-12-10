@@ -49,3 +49,7 @@ done
 Impeccable refresh: `cp -R <impeccable>/.claude/skills/impeccable/. impeccable/`
 after clearing the folder, plus `.claude/agents/*.md` → `impeccable/agents/`
 (keep `LICENSE` and `NOTICE.md`).
+
+## Plugin layout changes
+
+This repository is now a Claude Code plugin. Skill folders live under `skills/` (copy upstream updates there, not to the repository root). Skills that need React are under `legacy-react/` and are not loaded. Some skills were rewritten for Svelte or gained a "Svelte and SvelteKit projects" note; re-apply those after any upstream sync.
